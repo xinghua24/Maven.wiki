@@ -1,10 +1,6 @@
-## Maven
-
 Maven is a project management tool base on Project Object Model(POM)
 
-This project contains useful snippets and reference for working with Maven. 
-
-### LifeCycle
+## LifeCycle
 [Intro to LifeCycle](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html)
 
 There are three build-in build lifecycles
@@ -39,12 +35,12 @@ if you call a build phase, it will execute all the phases prior to the called bu
 
 You can not execute a lifecycle directly, you can only execute a phase or a plugin. So when you execute command **mvn clean**, the pre-client and clean phase are actually called, not the lifecycle.
 
-### Plugin and Goal
+## Plugin and Goal
 A Build Phase is Made Up of Plugin Goals. A plugin goal represents a specific task. A build phase without any goals will not be executed. 
 
 A plugin contains Goals. Plugins are make up of mojos(Maven plain Old Java Object). Each mojo is an executable goal in Maven
 
-### Execute Command
+## Execute Command
 to execute a goal, run command **mvn** follow by pluginName:goalName.
 
 Example: **mvn source:jar**  - bundle all source code in a jar file under Target directory, need to add maven source plugin to pom.xml for this goal to run.
@@ -56,7 +52,7 @@ to configure a plugin see [Guide to Configuring Plug-ins](https://maven.apache.o
 
 
 
-#### Useful links
+### Useful links
 
 [Apache Maven Home](https://maven.apache.org/index.html)
 
